@@ -1,0 +1,51 @@
+# ===== Python =====
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+*.egg
+venv/
+env/
+.venv/
+
+# ===== Node / React =====
+node_modules/
+npm-debug.log*
+
+# ===== IDE / Editor =====
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# ===== OS Files =====
+.DS_Store
+Thumbs.db
+
+# ===== Project Specific =====
+uploads/
+output/
+*.mp3
+*.wav
+*.m4a
+*.db
+*.sqlite
+*.sqlite3
+.pytest_cache/
+
+implementation_plan.md 
+SAD_Template.docx
+SRS_Template for SE.docx
+Test_Plan_Template for SE.docx
+docs/TEAM_GUIDE.md
+docs/TEAM_GUIDE_PHASE2.md 
+
+# ===== Coverage =====
+.coverage
+htmlcov/
+docs/coverage_html/
+
+# ===== Ignore Markdown Docs =====
+docs/*.md
+!docs/anagha-dry-run.md
